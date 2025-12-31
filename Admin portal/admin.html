@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Online Food Ordering System</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header>
+<h1>Admin Dashboard</h1>
+</header>
+
+
+<section class="Dashboard">
+<div class="Dashboard-box">
+<h2>Manage Orders</h2>
+<table>
+<tr>
+<th>Order ID</th>
+<th>Customer</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+<tr>
+<td>#101</td>
+<td>Sneha</td>
+<td>Pending</td>
+<td><button onclick="updateStatus()">Update</button></td>
+</tr>
+</table>
+</div>
+
+
+<div class="card">
+<h2>Add Food Items</h2>
+<input type="text" id="foodName" placeholder="Food Name">
+<input type="number" id="foodPrice" placeholder="Price">
+<button onclick="addFood()">Add Item</button>
+<p id="msg"></p>
+</div>
+</section>
+
+
+<script src="admin.js"></script>
+</body>
+</html>

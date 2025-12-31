@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Meal Magic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="Dashboard">
+            <h1 class="logo">Meal Magic</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="#" onclick="openLoginModal()">Login</a>
+                <a href="#" onclick="openRegisterModal()">Register</a>
+                <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="Dashboard">
+        <h2>Our Menu</h2>
+        
+        <div class="category-tabs">
+            <button class="category-tab active" onclick="filterMenu('all')">All Items</button>
+            <button class="category-tab" onclick="filterMenu('momo')">Momo</button>
+            <button class="category-tab" onclick="filterMenu('sizzler')">Sizzlers</button>
+            <button class="category-tab" onclick="filterMenu('pasta')">Pasta</button>
+            <button class="category-tab" onclick="filterMenu('salad')">Salads</button>
+            <button class="category-tab" onclick="filterMenu('dessert')">Desserts</button>
+             <button class="category-tab" onclick="filterMenu('Mocktails')">Mocktails</button>
+        </div>
+        
+        <div class="menu-grid" id="menuGrid">
+            <!-- Menu items loaded by JavaScript -->
+        </div>
+    </div>
+
+    <footer>
+        <div class="Dashboard">
+            <p>&copy; 2023 MealMagic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Login Modal -->
+<div id="loginModal" class="popup-box">
+    <div class="popup-content">
+        <span class="close" onclick="closeLoginModal()">&times;</span>
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" required>
+            </div>
+            <button type="submit" class="button">Login</button>
+            <p>Don't have an account? <a href="#" onclick="switchToRegister()">Register</a></p>
+        </form>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div id="registerModal" class="popup-box">
+    <div class="popup-content">
+        <span class="close" onclick="closeRegisterModal()">&times;</span>
+        <h2>Register</h2>
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="registerName">Full Name</label>
+                <input type="text" id="registerName" required>
+            </div>
+            <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="registerPhone">Phone Number</label>
+                <input type="tel" id="registerPhone" required>
+            </div>
+            <div class="form-group">
+                <label for="registerAddress">Address</label>
+                <textarea id="registerAddress" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" required>
+            </div>
+            <div class="form-group">
+                <label for="registerConfirmPassword">Confirm Password</label>
+                <input type="password" id="registerConfirmPassword" required>
+            </div>
+            <button type="submit" class="button">Register</button>
+            <p>Already have an account? <a href="#" onclick="switchToLogin()">Login</a></p>
+        </form>
+    </div>
+</div>
+<!-- Login Modal -->
+<div id="loginModal" class="popup-box">
+    <div class="modal-content">
+        <span class="close" onclick="closeLoginModal()">&times;</span>
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" required>
+            </div>
+            <button type="submit" class="button">Login</button>
+            <p>Don't have an account? <a href="#" onclick="switchToRegister()">Register</a></p>
+        </form>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div id="registerModal" class="popup-box">
+    <div class="popup-content">
+        <span class="close" onclick="closeRegisterModal()">&times;</span>
+        <h2>Register</h2>
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="registerName">Full Name</label>
+                <input type="text" id="registerName" required>
+            </div>
+            <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="registerPhone">Phone Number</label>
+                <input type="tel" id="registerPhone" required>
+            </div>
+            <div class="form-group">
+                <label for="registerAddress">Address</label>
+                <textarea id="registerAddress" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" required>
+            </div>
+            <div class="form-group">
+                <label for="registerConfirmPassword">Confirm Password</label>
+                <input type="password" id="registerConfirmPassword" required>
+            </div>
+            <button type="submit" class="button">Register</button>
+            <p>Already have an account? <a href="#" onclick="switchToLogin()">Login</a></p>
+        </form>
+    </div>
+</div>
+</body>
+</html>
